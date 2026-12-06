@@ -12,9 +12,8 @@
 
 ### `$ cat now.txt`
 
-- Currently working on **YOUR_CURRENT_FOCUS**
 - Mostly writing **Python**, building backend services and APIs
-- Happy to talk about **YOUR_TOPIC**
+- Happy to talk about **AWS**
 
 <br>
 
