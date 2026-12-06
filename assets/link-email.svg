@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 46" width="220" height="46" role="img" aria-label="Email">
+  <title>Email</title>
+  <rect x="1" y="1" width="218" height="44" rx="10" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+    <text x="20" y="29"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">mail</tspan></text>
+    <text x="200" y="29" text-anchor="end" fill="#7d8aa0">↗</text>
+  </g>
+</svg>

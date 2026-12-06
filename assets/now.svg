@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="cat now.txt: currently working on AI Content Agent">
+  <title>~/now</title>
+  <rect x="1" y="1" width="898" height="130" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v23H1z" fill="#1b2330"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#303a4b" stroke-width="1"/>
+  <circle cx="24" cy="19" r="5.5" fill="#ec6a5e"/>
+  <circle cx="42" cy="19" r="5.5" fill="#f4bf4f"/>
+  <circle cx="60" cy="19" r="5.5" fill="#61c554"/>
+  <text x="450" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8aa0">~/now</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18">
+    <text x="40" y="74"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat now.txt</tspan></text>
+    <text x="40" y="108" fill="#9aa7bb">Currently working on <tspan fill="#2dd4bf">YOUR_CURRENT_FOCUS</tspan></text>
+  </g>
+</svg>

@@ -18,11 +18,7 @@
 
     <text x="40" y="184"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3"> cat focus.txt</tspan></text>
 
-    <text x="40" y="220" fill="#9aa7bb">Python  ·  APIs  ·  services  ·  open source</text>
+    <text x="40" y="220" fill="#9aa7bb">Python  ·  AWS  ·  DevOps  ·  Open Source</text>
 
-    <text x="40" y="262"><tspan fill="#2dd4bf">~ $</tspan></text>
-    <rect x="84" y="247" width="10" height="20" fill="#2dd4bf">
-      <animate attributeName="opacity" values="1;0" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
-    </rect>
   </g>
 </svg>
