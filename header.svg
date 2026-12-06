@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" role="img" aria-label="Terminal window: whoami, Harshita Aggarwal, Backend Developer">
+  <title>harshita@backend:~ $ whoami — Harshita Aggarwal, Backend Developer</title>
+
+  <!-- Fixed palette: a self-contained dark terminal window, readable on GitHub Light and Dark -->
+  <rect x="1" y="1" width="898" height="288" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v31H1z" fill="#1b2330"/>
+  <line x1="1" y1="44" x2="899" y2="44" stroke="#303a4b" stroke-width="1"/>
+
+  <circle cx="30" cy="23" r="6.5" fill="#ec6a5e"/>
+  <circle cx="52" cy="23" r="6.5" fill="#f4bf4f"/>
+  <circle cx="74" cy="23" r="6.5" fill="#61c554"/>
+  <text x="450" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7d8aa0">harshita@backend: ~</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18">
+    <text x="40" y="92"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+
+    <text x="40" y="136" font-size="28" font-weight="700"><tspan fill="#e6edf3">Harshita Aggarwal</tspan><tspan fill="#2dd4bf" font-weight="400"> · Backend Developer</tspan></text>
+
+    <text x="40" y="184"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3"> cat focus.txt</tspan></text>
+
+    <text x="40" y="220" fill="#9aa7bb">Python  ·  APIs  ·  services  ·  open source</text>
+
+    <text x="40" y="262"><tspan fill="#2dd4bf">~ $</tspan></text>
+    <rect x="84" y="247" width="10" height="20" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
