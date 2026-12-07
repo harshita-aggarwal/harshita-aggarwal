@@ -20,7 +20,7 @@ from html import escape
 NAME = "Harshita Aggarwal"
 ROLE = "Backend Developer"
 FOCUS = "Python  ·  AWS  ·  DevOps  ·  Open Source"
-NOW = ""            # e.g. "building a payments API in Python". Leave empty to hide this line.
+NOW = "AI Content Agent"            # e.g. "building a payments API in Python". Leave empty to hide this line.
 HOST = "harshita@backend: ~"
 
 # Languages to leave out of the charts. Edit freely.
