@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 702" width="900" height="702" role="img" aria-label="harshita@backend: ~">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 780" width="900" height="780" role="img" aria-label="harshita@backend: ~">
   <title>harshita@backend: ~</title>
-  <rect x="1" y="1" width="898" height="700" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="810" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
   <path d="M1 13a12 12 0 0 1 12-12h874a12 12 0 0 1 12 12v23H1z" fill="#1b2330"/>
   <line x1="1" y1="36" x2="899" y2="36" stroke="#303a4b" stroke-width="1"/>
   <circle cx="24" cy="19" r="5.5" fill="#ec6a5e"/>
@@ -8,125 +8,102 @@
   <circle cx="60" cy="19" r="5.5" fill="#61c554"/>
   <text x="450.0" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8aa0">harshita@backend: ~</text>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
-    <text x="40" y="84" font-size="18"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">whoami</tspan></text>
+    <text x="40" y="84" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">whoami</tspan></text>
     <text x="40" y="128" font-size="28" font-weight="700" fill="#e6edf3">Harshita Aggarwal<tspan fill="#2dd4bf" font-weight="400" dx="0.6em">· Backend Developer</tspan></text>
-    <text x="40" y="172" font-size="18"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat focus.txt</tspan></text>
-    <text x="40" y="204" font-size="18" fill="#9aa7bb" xml:space="preserve">Python  ·  AWS  ·  DevOps  ·  Open Source</text>
-    <text x="40" y="248" font-size="18"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat now.txt</tspan></text>
-    <text x="40" y="280" font-size="18" fill="#9aa7bb">AI Content Agent</text>
-    <rect x="540" y="314" width="320" height="332" rx="8" fill="#10151c" stroke="#303a4b" stroke-width="1.5"/>
-    <text x="560" y="340" font-size="12" fill="#9aa7bb">languages --by commits</text>
-    <line x1="541" y1="354" x2="859" y2="354" stroke="#303a4b" stroke-width="1"/>
-    <text x="560" y="386" font-size="14" fill="#e6edf3">JavaScript</text>
-    <rect x="664" y="377" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="377" width="40.4" height="8" rx="4" fill="#2dd4bf"/>
-    <text x="840" y="386" text-anchor="end" font-size="13" fill="#9aa7bb">33.7%</text>
-    <text x="560" y="416" font-size="14" fill="#e6edf3">Go</text>
-    <rect x="664" y="407" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="407" width="27.8" height="8" rx="4" fill="#f4bf4f"/>
-    <text x="840" y="416" text-anchor="end" font-size="13" fill="#9aa7bb">23.1%</text>
-    <text x="560" y="446" font-size="14" fill="#e6edf3">TypeScript</text>
-    <rect x="664" y="437" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="437" width="25.1" height="8" rx="4" fill="#6cb6ff"/>
-    <text x="840" y="446" text-anchor="end" font-size="13" fill="#9aa7bb">20.9%</text>
-    <text x="560" y="476" font-size="14" fill="#e6edf3">HTML</text>
-    <rect x="664" y="467" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="467" width="11.6" height="8" rx="4" fill="#b392f0"/>
-    <text x="840" y="476" text-anchor="end" font-size="13" fill="#9aa7bb">9.7%</text>
-    <text x="560" y="506" font-size="14" fill="#e6edf3">Python</text>
-    <rect x="664" y="497" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="497" width="11.1" height="8" rx="4" fill="#ec6a5e"/>
-    <text x="840" y="506" text-anchor="end" font-size="13" fill="#9aa7bb">9.2%</text>
-    <text x="560" y="536" font-size="14" fill="#e6edf3">CSS</text>
-    <rect x="664" y="527" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="527" width="3.6" height="8" rx="4" fill="#61c554"/>
-    <text x="840" y="536" text-anchor="end" font-size="13" fill="#9aa7bb">3.0%</text>
-    <text x="560" y="566" font-size="14" fill="#e6edf3">C</text>
-    <rect x="664" y="557" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="557" width="3.0" height="8" rx="4" fill="#f0a8c4"/>
-    <text x="840" y="566" text-anchor="end" font-size="13" fill="#9aa7bb">0.3%</text>
-    <text x="560" y="596" font-size="14" fill="#e6edf3">C++</text>
-    <rect x="664" y="587" width="120" height="8" rx="4" fill="#222b3a"/>
-    <rect x="664" y="587" width="3.0" height="8" rx="4" fill="#8aa0b8"/>
-    <text x="840" y="596" text-anchor="end" font-size="13" fill="#9aa7bb">0.0%</text>
-    <text x="560" y="630" font-size="10" fill="#7d8aa0">last 12 months · weighted by commits</text>
-    <text x="40" y="336" font-size="16"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">languages --by commits</tspan><tspan fill="#7d8aa0" dx="1.2em"># preview →</tspan></text>
-    <text x="40" y="386" font-size="16"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">languages --by size</tspan></text>
-    <defs><clipPath id="sizeclip"><rect x="40" y="402" width="440" height="10" rx="5"/></clipPath></defs>
-    <rect x="40" y="402" width="440" height="10" rx="5" fill="#222b3a"/>
-    <g clip-path="url(#sizeclip)"><rect x="40.0" y="402" width="283.5" height="10" fill="#2dd4bf"/><rect x="323.0" y="402" width="64.5" height="10" fill="#f4bf4f"/><rect x="387.0" y="402" width="34.3" height="10" fill="#6cb6ff"/><rect x="420.8" y="402" width="21.8" height="10" fill="#b392f0"/><rect x="442.2" y="402" width="15.2" height="10" fill="#ec6a5e"/><rect x="456.9" y="402" width="14.8" height="10" fill="#61c554"/></g>
-    <text x="40" y="436" font-size="13"><tspan fill="#2dd4bf">●</tspan><tspan fill="#e6edf3" dx="0.5em">JavaScript</tspan><tspan fill="#7d8aa0" dx="0.5em">64%</tspan></text>
-    <text x="190" y="436" font-size="13"><tspan fill="#f4bf4f">●</tspan><tspan fill="#e6edf3" dx="0.5em">TypeScript</tspan><tspan fill="#7d8aa0" dx="0.5em">15%</tspan></text>
-    <text x="340" y="436" font-size="13"><tspan fill="#6cb6ff">●</tspan><tspan fill="#e6edf3" dx="0.5em">Go</tspan><tspan fill="#7d8aa0" dx="0.5em">8%</tspan></text>
-    <text x="40" y="458" font-size="13"><tspan fill="#b392f0">●</tspan><tspan fill="#e6edf3" dx="0.5em">Python</tspan><tspan fill="#7d8aa0" dx="0.5em">5%</tspan></text>
-    <text x="190" y="458" font-size="13"><tspan fill="#ec6a5e">●</tspan><tspan fill="#e6edf3" dx="0.5em">MDX</tspan><tspan fill="#7d8aa0" dx="0.5em">3%</tspan></text>
-    <text x="340" y="458" font-size="13"><tspan fill="#61c554">●</tspan><tspan fill="#e6edf3" dx="0.5em">CSS</tspan><tspan fill="#7d8aa0" dx="0.5em">3%</tspan></text>
-    <text x="40" y="508" font-size="16"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">activity --year</tspan><tspan fill="#7d8aa0" dx="1.2em"># weekly</tspan></text>
-    <text x="40" y="548" font-size="26" font-weight="700" fill="#e6edf3">124</text>
-    <text x="40" y="566" font-size="11" fill="#7d8aa0">commits</text>
-    <text x="132" y="548" font-size="26" font-weight="700" fill="#e6edf3">4</text>
-    <text x="132" y="566" font-size="11" fill="#7d8aa0">PRs</text>
-    <text x="224" y="548" font-size="26" font-weight="700" fill="#e6edf3">0</text>
-    <text x="224" y="566" font-size="11" fill="#7d8aa0">issues</text>
-    <text x="316" y="548" font-size="26" font-weight="700" fill="#e6edf3">0</text>
-    <text x="316" y="566" font-size="11" fill="#7d8aa0">reviews</text>
-    <text x="408" y="548" font-size="26" font-weight="700" fill="#2dd4bf">1d</text>
-    <text x="408" y="566" font-size="11" fill="#7d8aa0">streak</text>
-    <text x="408" y="580" font-size="10" fill="#7d8aa0">best 8d</text>
-    <rect x="40.0" y="625.2" width="6.7" height="6.8" rx="1.5" fill="#2dd4bf"><title>7</title></rect>
-    <rect x="48.3" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="56.6" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="64.9" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="73.2" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="81.5" y="625.2" width="6.7" height="6.8" rx="1.5" fill="#2dd4bf"><title>7</title></rect>
-    <rect x="89.8" y="623.2" width="6.7" height="8.8" rx="1.5" fill="#2dd4bf"><title>9</title></rect>
-    <rect x="98.1" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#2dd4bf"><title>2</title></rect>
-    <rect x="106.4" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="114.7" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="123.0" y="628.1" width="6.7" height="3.9" rx="1.5" fill="#2dd4bf"><title>4</title></rect>
-    <rect x="131.3" y="615.5" width="6.7" height="16.5" rx="1.5" fill="#2dd4bf"><title>17</title></rect>
-    <rect x="139.6" y="626.2" width="6.7" height="5.8" rx="1.5" fill="#2dd4bf"><title>6</title></rect>
-    <rect x="147.9" y="596.0" width="6.7" height="36.0" rx="1.5" fill="#2dd4bf"><title>37</title></rect>
-    <rect x="156.2" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#2dd4bf"><title>1</title></rect>
-    <rect x="164.5" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#2dd4bf"><title>1</title></rect>
-    <rect x="172.8" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="181.1" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="189.4" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="197.7" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="206.0" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="214.3" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="222.6" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="230.9" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="239.2" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="247.5" y="626.2" width="6.7" height="5.8" rx="1.5" fill="#2dd4bf"><title>6</title></rect>
-    <rect x="255.8" y="611.6" width="6.7" height="20.4" rx="1.5" fill="#2dd4bf"><title>21</title></rect>
-    <rect x="264.2" y="629.1" width="6.7" height="2.9" rx="1.5" fill="#2dd4bf"><title>3</title></rect>
-    <rect x="272.5" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="280.8" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="289.1" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="297.4" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="305.7" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="314.0" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="322.3" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="330.6" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#2dd4bf"><title>1</title></rect>
-    <rect x="338.9" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="347.2" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="355.5" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="363.8" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="372.1" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="380.4" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="388.7" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="397.0" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="405.3" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="413.6" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="421.9" y="626.2" width="6.7" height="5.8" rx="1.5" fill="#2dd4bf"><title>6</title></rect>
-    <rect x="430.2" y="626.2" width="6.7" height="5.8" rx="1.5" fill="#2dd4bf"><title>6</title></rect>
-    <rect x="438.5" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#2dd4bf"><title>1</title></rect>
-    <rect x="446.8" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="455.1" y="630.0" width="6.7" height="2.0" rx="1.5" fill="#222b3a"><title>0</title></rect>
-    <rect x="463.4" y="623.2" width="6.7" height="8.8" rx="1.5" fill="#2dd4bf"><title>9</title></rect>
-    <rect x="471.7" y="621.3" width="6.7" height="10.7" rx="1.5" fill="#2dd4bf"><title>11</title></rect>
-    <text x="40" y="672" font-size="18"><tspan fill="#2dd4bf">~ $</tspan></text>
-    <rect x="84" y="657" width="10" height="20" fill="#2dd4bf"><animate attributeName="opacity" values="1;0" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/></rect>
+    <text x="40" y="172" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat focus.txt</tspan></text>
+    <text x="40" y="204" font-size="17" fill="#9aa7bb" xml:space="preserve">Python  ·  AWS  ·  DevOps  ·  Open Source</text>
+    <text x="40" y="248" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat now.txt</tspan></text>
+    <text x="40" y="280" font-size="17" fill="#9aa7bb">AI Coding Agent</text>
+    <text x="40" y="332" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">git log --since=&quot;1 year ago&quot; | langs | sort -rn | head -6</tspan><tspan fill="#7d8aa0" dx="1.2em"># most used languages</tspan></text>
+    <text x="40" y="366" font-size="15" fill="#e6edf3">JavaScript</text>
+    <rect x="170" y="356" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="356" width="600.0" height="10" rx="5" fill="#2dd4bf"/>
+    <text x="860" y="366" text-anchor="end" font-size="14" fill="#9aa7bb">33.4%</text>
+    <text x="40" y="394" font-size="15" fill="#e6edf3">Go</text>
+    <rect x="170" y="384" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="384" width="412.1" height="10" rx="5" fill="#f4bf4f"/>
+    <text x="860" y="394" text-anchor="end" font-size="14" fill="#9aa7bb">23.0%</text>
+    <text x="40" y="422" font-size="15" fill="#e6edf3">TypeScript</text>
+    <rect x="170" y="412" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="412" width="372.3" height="10" rx="5" fill="#6cb6ff"/>
+    <text x="860" y="422" text-anchor="end" font-size="14" fill="#9aa7bb">20.7%</text>
+    <text x="40" y="450" font-size="15" fill="#e6edf3">Python</text>
+    <rect x="170" y="440" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="440" width="179.4" height="10" rx="5" fill="#b392f0"/>
+    <text x="860" y="450" text-anchor="end" font-size="14" fill="#9aa7bb">10.0%</text>
+    <text x="40" y="478" font-size="15" fill="#e6edf3">HTML</text>
+    <rect x="170" y="468" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="468" width="172.2" height="10" rx="5" fill="#ec6a5e"/>
+    <text x="860" y="478" text-anchor="end" font-size="14" fill="#9aa7bb">9.6%</text>
+    <text x="40" y="506" font-size="15" fill="#e6edf3">CSS</text>
+    <rect x="170" y="496" width="600" height="10" rx="5" fill="#222b3a"/>
+    <rect x="170" y="496" width="53.0" height="10" rx="5" fill="#61c554"/>
+    <text x="860" y="506" text-anchor="end" font-size="14" fill="#9aa7bb">3.0%</text>
+    <text x="40" y="558" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">cat contributions.json | jq .totals</tspan><tspan fill="#7d8aa0" dx="1.2em"># last 12 months</tspan></text>
+    <text x="40" y="604" font-size="28" font-weight="700" fill="#e6edf3">125</text>
+    <text x="40" y="623" font-size="12" fill="#7d8aa0">commits</text>
+    <text x="204" y="604" font-size="28" font-weight="700" fill="#e6edf3">4</text>
+    <text x="204" y="623" font-size="12" fill="#7d8aa0">pull requests</text>
+    <text x="368" y="604" font-size="28" font-weight="700" fill="#e6edf3">0</text>
+    <text x="368" y="623" font-size="12" fill="#7d8aa0">issues</text>
+    <text x="532" y="604" font-size="28" font-weight="700" fill="#e6edf3">3</text>
+    <text x="532" y="623" font-size="12" fill="#7d8aa0">repos contributed to</text>
+    <text x="696" y="604" font-size="28" font-weight="700" fill="#2dd4bf">1</text>
+    <text x="696" y="623" font-size="12" fill="#7d8aa0">day streak</text>
+    <text x="696" y="638" font-size="11" fill="#7d8aa0">best 8</text>
+    <text x="40" y="684" font-size="17"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">git log --since=&quot;1 year ago&quot; --format=%cd | uniq -c</tspan><tspan fill="#7d8aa0" dx="1.2em"># per week</tspan></text>
+    <rect x="40.0" y="742.4" width="12.5" height="7.6" rx="2" fill="#2dd4bf"><title>7</title></rect>
+    <rect x="55.5" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="70.9" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="86.4" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="101.9" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="117.4" y="742.4" width="12.5" height="7.6" rx="2" fill="#2dd4bf"><title>7</title></rect>
+    <rect x="132.8" y="740.3" width="12.5" height="9.7" rx="2" fill="#2dd4bf"><title>9</title></rect>
+    <rect x="148.3" y="747.8" width="12.5" height="2.2" rx="2" fill="#2dd4bf"><title>2</title></rect>
+    <rect x="163.8" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="179.2" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="194.7" y="745.7" width="12.5" height="4.3" rx="2" fill="#2dd4bf"><title>4</title></rect>
+    <rect x="210.2" y="731.6" width="12.5" height="18.4" rx="2" fill="#2dd4bf"><title>17</title></rect>
+    <rect x="225.7" y="743.5" width="12.5" height="6.5" rx="2" fill="#2dd4bf"><title>6</title></rect>
+    <rect x="241.1" y="710.0" width="12.5" height="40.0" rx="2" fill="#2dd4bf"><title>37</title></rect>
+    <rect x="256.6" y="748.0" width="12.5" height="2.0" rx="2" fill="#2dd4bf"><title>1</title></rect>
+    <rect x="272.1" y="748.0" width="12.5" height="2.0" rx="2" fill="#2dd4bf"><title>1</title></rect>
+    <rect x="287.5" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="303.0" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="318.5" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="334.0" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="349.4" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="364.9" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="380.4" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="395.8" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="411.3" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="426.8" y="743.5" width="12.5" height="6.5" rx="2" fill="#2dd4bf"><title>6</title></rect>
+    <rect x="442.3" y="727.3" width="12.5" height="22.7" rx="2" fill="#2dd4bf"><title>21</title></rect>
+    <rect x="457.7" y="746.8" width="12.5" height="3.2" rx="2" fill="#2dd4bf"><title>3</title></rect>
+    <rect x="473.2" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="488.7" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="504.2" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="519.6" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="535.1" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="550.6" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="566.0" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="581.5" y="748.0" width="12.5" height="2.0" rx="2" fill="#2dd4bf"><title>1</title></rect>
+    <rect x="597.0" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="612.5" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="627.9" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="643.4" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="658.9" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="674.3" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="689.8" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="705.3" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="720.8" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="736.2" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="751.7" y="743.5" width="12.5" height="6.5" rx="2" fill="#2dd4bf"><title>6</title></rect>
+    <rect x="767.2" y="743.5" width="12.5" height="6.5" rx="2" fill="#2dd4bf"><title>6</title></rect>
+    <rect x="782.6" y="748.0" width="12.5" height="2.0" rx="2" fill="#2dd4bf"><title>1</title></rect>
+    <rect x="798.1" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="813.6" y="748.0" width="12.5" height="2.0" rx="2" fill="#222b3a"><title>0</title></rect>
+    <rect x="829.1" y="740.3" width="12.5" height="9.7" rx="2" fill="#2dd4bf"><title>9</title></rect>
+    <rect x="844.5" y="737.0" width="12.5" height="13.0" rx="2" fill="#2dd4bf"><title>12</title></rect>
   </g>
 </svg>
