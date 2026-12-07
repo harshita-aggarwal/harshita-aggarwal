@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw terminal-styled stat cards (SVG) for a GitHub profile README.
+"""Draw your whole GitHub profile as ONE terminal-style SVG.
 
 Standard library only. Reads a token from the GH_TOKEN environment variable
 (a classic PAT with `repo` and `read:user` scopes so private work is counted).
@@ -16,17 +16,22 @@ import sys
 import urllib.request
 from html import escape
 
-# ---- Palette (matches assets/header.svg) -----------------------------------
-BG, BORDER, BAR = "#141a23", "#303a4b", "#1b2330"
+# ---- Edit these: the text shown in the terminal -----------------------------
+NAME = "Harshita Aggarwal"
+ROLE = "Backend Developer"
+FOCUS = "Python  ·  AWS  ·  DevOps  ·  Open Source"
+NOW = ""            # e.g. "building a payments API in Python". Leave empty to hide this line.
+HOST = "harshita@backend: ~"
+
+# Languages to leave out of the charts. Edit freely.
+EXCLUDE = {"Jupyter Notebook", "Dockerfile", "Makefile"}
+
+# ---- Palette ----------------------------------------------------------------
+BG, BORDER, BAR, PANE = "#141a23", "#303a4b", "#1b2330", "#10151c"
 TEXT, SOFT, MUTED = "#e6edf3", "#9aa7bb", "#7d8aa0"
 ACCENT, TRACK = "#2dd4bf", "#222b3a"
-LANG_COLORS = ["#2dd4bf", "#f4bf4f", "#6cb6ff", "#b392f0", "#ec6a5e", "#61c554"]
-HEAT = ["#1c2432", "#0f3d38", "#17695f", "#1fa393", "#2dd4bf"]
+LANG_COLORS = ["#2dd4bf", "#f4bf4f", "#6cb6ff", "#b392f0", "#ec6a5e", "#61c554", "#f0a8c4", "#8aa0b8"]
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
-
-# Languages to leave out of the charts (markup/noise). Edit freely.
-EXCLUDE = {"Jupyter Notebook", "Dockerfile", "Makefile"}
-TOP_N = 6
 
 LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2,
           "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
@@ -114,23 +119,27 @@ def demo_data():
     rnd = random.Random(7)
     start = dt.date.today() - dt.timedelta(days=364)
     start -= dt.timedelta(days=(start.weekday() + 1) % 7)   # back to a Sunday
-    days = []
+    days, burst = [], 0
     for i in range(371):
         d = start + dt.timedelta(days=i)
         if d > dt.date.today():
             break
-        c = 0 if rnd.random() < 0.35 else rnd.randint(1, 14)
-        lvl = 0 if c == 0 else 1 if c < 3 else 2 if c < 6 else 3 if c < 10 else 4
-        days.append({"date": d.isoformat(), "count": c, "level": lvl})
-    days[-1]["count"], days[-1]["level"] = 4, 2
+        if burst == 0 and rnd.random() < 0.05:
+            burst = rnd.randint(2, 8)
+        c = rnd.randint(1, 9) if burst > 0 else (1 if rnd.random() < 0.06 else 0)
+        burst = max(0, burst - 1)
+        days.append({"date": d.isoformat(), "count": c, "level": 0})
+    for d in days[-3:]:
+        d["count"] = max(d["count"], 2)
     return {
-        "size": {"Python": 612000, "TypeScript": 140000, "Go": 96000, "Shell": 41000, "SQL": 22000, "HCL": 9000},
-        "activity": {"Python": 520, "Go": 140, "TypeScript": 90, "Shell": 55, "SQL": 31, "HCL": 12},
-        "days": days, "commits": 612, "prs": 74, "issues": 19, "reviews": 48,
+        "size": {"JavaScript": 66.67, "TypeScript": 15.08, "Go": 7.96, "MDX": 3.47,
+                 "CSS": 3.37, "HTML": 2.07, "Python": 1.37},
+        "activity": {"JavaScript": 39.33, "TSX": 29.12, "Go": 23.95, "TypeScript": 6.64, "Python": 0.96},
+        "days": days, "commits": 154, "prs": 4, "issues": 0, "reviews": 0,
     }
 
 
-# ---- SVG helpers ------------------------------------------------------------
+# ---- Helpers ------------------------------------------------------------------
 def window(w, h, title, body):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(title)}">
   <title>{escape(title)}</title>
@@ -148,27 +157,16 @@ def window(w, h, title, body):
 '''
 
 
-def language_card(counts, title, note):
-    w, h = 440, 268
+def top_languages(counts, n):
+    """Return [(name, percent)] for the n biggest languages (percent of all included)."""
     items = sorted(((k, v) for k, v in counts.items() if k not in EXCLUDE and v > 0),
                    key=lambda kv: -kv[1])
     total = sum(v for _, v in items)
-    rows = []
-    if not total:
-        rows.append(f'    <text x="24" y="76" font-size="14" fill="{MUTED}">no data yet</text>')
-    for i, (name, val) in enumerate(items[:TOP_N]):
-        pct = val / total * 100
-        y = 74 + i * 30
-        color = LANG_COLORS[i % len(LANG_COLORS)]
-        label = name if len(name) <= 12 else name[:11] + "…"
-        bar_w = max(3.0, pct / 100 * 220)
-        rows.append(
-            f'    <text x="24" y="{y}" font-size="14" fill="{TEXT}">{escape(label)}</text>\n'
-            f'    <rect x="140" y="{y - 9}" width="220" height="8" rx="4" fill="{TRACK}"/>\n'
-            f'    <rect x="140" y="{y - 9}" width="{bar_w:.1f}" height="8" rx="4" fill="{color}"/>\n'
-            f'    <text x="416" y="{y}" text-anchor="end" font-size="13" fill="{SOFT}">{pct:.1f}%</text>')
-    rows.append(f'    <text x="24" y="{h - 16}" font-size="10" fill="{MUTED}">{escape(note)}</text>')
-    return window(w, h, title, "\n".join(rows))
+    return [(k, v / total * 100) for k, v in items[:n]] if total else []
+
+
+def short(name, limit):
+    return name if len(name) <= limit else name[:limit - 1] + "…"
 
 
 def streaks(days):
@@ -188,41 +186,113 @@ def streaks(days):
     return current, longest
 
 
-def contributions_card(data):
-    w, h = 900, 328
-    current, longest = streaks(data["days"])
-    stats = [("commits", data["commits"], TEXT), ("pull requests", data["prs"], TEXT),
-             ("issues", data["issues"], TEXT), ("reviews", data["reviews"], TEXT),
-             ("current streak", f"{current}d", ACCENT)]
-    parts = []
-    for i, (label, value, color) in enumerate(stats):
-        x = 40 + i * 172
-        parts.append(f'    <text x="{x}" y="88" font-size="30" font-weight="700" fill="{color}">{value}</text>')
-        parts.append(f'    <text x="{x}" y="110" font-size="12" fill="{MUTED}">{label}</text>')
-    parts.append(f'    <text x="{40 + 4 * 172}" y="128" font-size="11" fill="{MUTED}">longest {longest}d</text>')
-
-    # Calendar heatmap: columns are weeks, rows are Sunday..Saturday
-    first = dt.date.fromisoformat(min(d["date"] for d in data["days"]))
+def weekly_totals(days):
+    first = min(dt.date.fromisoformat(d["date"]) for d in days)
     first_sunday = first - dt.timedelta(days=(first.weekday() + 1) % 7)
-    cell, gap = 13, 3
-    weeks = max(((dt.date.fromisoformat(d["date"]) - first_sunday).days // 7 for d in data["days"]), default=0) + 1
-    x0 = (w - (weeks * (cell + gap) - gap)) / 2
-    y0 = 158
-    for d in data["days"]:
-        date = dt.date.fromisoformat(d["date"])
-        col = (date - first_sunday).days // 7
-        row = (date.weekday() + 1) % 7
-        parts.append(
-            f'    <rect x="{x0 + col * (cell + gap):.1f}" y="{y0 + row * (cell + gap)}" width="{cell}" height="{cell}" '
-            f'rx="2.5" fill="{HEAT[d["level"]]}"><title>{d["date"]}: {d["count"]}</title></rect>')
+    totals = {}
+    for d in days:
+        idx = (dt.date.fromisoformat(d["date"]) - first_sunday).days // 7
+        totals[idx] = totals.get(idx, 0) + d["count"]
+    return [totals.get(i, 0) for i in range(max(totals) + 1)][-53:]
 
-    ly = y0 + 7 * (cell + gap) + 22
-    parts.append(f'    <text x="{w - 40}" y="{ly}" text-anchor="end" font-size="11" fill="{MUTED}">more</text>')
-    for i, c in enumerate(HEAT):
-        parts.append(f'    <rect x="{w - 40 - 36 - (5 - i) * 16 + 3}" y="{ly - 11}" width="12" height="12" rx="2.5" fill="{c}"/>')
-    parts.append(f'    <text x="{w - 40 - 36 - 5 * 16 - 2}" y="{ly}" text-anchor="end" font-size="11" fill="{MUTED}">less</text>')
-    parts.append(f'    <text x="40" y="{ly}" font-size="10" fill="{MUTED}">last 12 months · private activity included</text>')
-    return window(w, h, "~/contributions", "\n".join(parts))
+
+def cmd(x, y, command, comment=None, size=18):
+    extra = f'<tspan fill="{MUTED}" dx="1.2em"># {escape(comment)}</tspan>' if comment else ""
+    return (f'    <text x="{x}" y="{y}" font-size="{size}"><tspan fill="{ACCENT}">~ $</tspan>'
+            f'<tspan fill="{TEXT}" dx="0.6em">{escape(command)}</tspan>{extra}</text>')
+
+
+# ---- The one terminal window -------------------------------------------------
+def terminal_svg(data):
+    w = 900
+    L = []
+
+    # Top: who am I
+    y = 84
+    L.append(cmd(40, y, "whoami"))
+    y += 44
+    L.append(f'    <text x="40" y="{y}" font-size="28" font-weight="700" fill="{TEXT}">{escape(NAME)}'
+             f'<tspan fill="{ACCENT}" font-weight="400" dx="0.6em">· {escape(ROLE)}</tspan></text>')
+    y += 44
+    L.append(cmd(40, y, "cat focus.txt"))
+    y += 32
+    L.append(f'    <text x="40" y="{y}" font-size="18" fill="{SOFT}" xml:space="preserve">{escape(FOCUS)}</text>')
+    if NOW.strip():
+        y += 44
+        L.append(cmd(40, y, "cat now.txt"))
+        y += 32
+        L.append(f'    <text x="40" y="{y}" font-size="18" fill="{SOFT}">{escape(NOW)}</text>')
+    y0 = y + 56                       # baseline of the first "stats" command
+
+    # Right: preview pane for `languages --by commits`
+    act = top_languages(data["activity"], 8)
+    px, pw = 540, 320
+    top = y0 - 22
+    ph = 72 + max(len(act) - 1, 1) * 30 + 50        # pane height fits its rows
+    L.append(f'    <rect x="{px}" y="{top}" width="{pw}" height="{ph}" rx="8" fill="{PANE}" stroke="{BORDER}" stroke-width="1.5"/>')
+    L.append(f'    <text x="{px + 20}" y="{top + 26}" font-size="12" fill="{SOFT}">languages --by commits</text>')
+    L.append(f'    <line x1="{px + 1}" y1="{top + 40}" x2="{px + pw - 1}" y2="{top + 40}" stroke="{BORDER}" stroke-width="1"/>')
+    if not act:
+        L.append(f'    <text x="{px + 20}" y="{top + 76}" font-size="14" fill="{MUTED}">no data yet</text>')
+    for i, (name, pct) in enumerate(act):
+        ry = top + 72 + i * 30
+        color = LANG_COLORS[i % len(LANG_COLORS)]
+        bar_w = max(3.0, pct / 100 * 120)
+        L.append(
+            f'    <text x="{px + 20}" y="{ry}" font-size="14" fill="{TEXT}">{escape(short(name, 10))}</text>\n'
+            f'    <rect x="{px + 124}" y="{ry - 9}" width="120" height="8" rx="4" fill="{TRACK}"/>\n'
+            f'    <rect x="{px + 124}" y="{ry - 9}" width="{bar_w:.1f}" height="8" rx="4" fill="{color}"/>\n'
+            f'    <text x="{px + pw - 20}" y="{ry}" text-anchor="end" font-size="13" fill="{SOFT}">{pct:.1f}%</text>')
+    L.append(f'    <text x="{px + 20}" y="{top + ph - 16}" font-size="10" fill="{MUTED}">last 12 months · weighted by commits</text>')
+
+    # Left: commands
+    L.append(cmd(40, y0, "languages --by commits", "preview →", size=16))
+
+    L.append(cmd(40, y0 + 50, "languages --by size", size=16))
+    sizes = top_languages(data["size"], 6)
+    L.append('    <defs><clipPath id="sizeclip"><rect x="40" y="%d" width="440" height="10" rx="5"/></clipPath></defs>' % (y0 + 66))
+    L.append(f'    <rect x="40" y="{y0 + 66}" width="440" height="10" rx="5" fill="{TRACK}"/>')
+    x = 40.0
+    segs = []
+    for i, (name, pct) in enumerate(sizes):
+        seg = pct / 100 * 440
+        segs.append(f'<rect x="{x:.1f}" y="{y0 + 66}" width="{seg + 0.5:.1f}" height="10" fill="{LANG_COLORS[i % len(LANG_COLORS)]}"/>')
+        x += seg
+    L.append('    <g clip-path="url(#sizeclip)">' + "".join(segs) + '</g>')
+    for i, (name, pct) in enumerate(sizes):
+        lx = 40 + (i % 3) * 150
+        ly = y0 + 100 + (i // 3) * 22
+        L.append(f'    <text x="{lx}" y="{ly}" font-size="13"><tspan fill="{LANG_COLORS[i % len(LANG_COLORS)]}">●</tspan>'
+                 f'<tspan fill="{TEXT}" dx="0.5em">{escape(short(name, 10))}</tspan>'
+                 f'<tspan fill="{MUTED}" dx="0.5em">{pct:.0f}%</tspan></text>')
+
+    L.append(cmd(40, y0 + 172, "activity --year", "weekly", size=16))
+    current, longest = streaks(data["days"])
+    stats = [("commits", f'{data["commits"]:,}', TEXT), ("PRs", f'{data["prs"]:,}', TEXT),
+             ("issues", f'{data["issues"]:,}', TEXT), ("reviews", f'{data["reviews"]:,}', TEXT),
+             ("streak", f"{current}d", ACCENT)]
+    for i, (label, value, color) in enumerate(stats):
+        sx = 40 + i * 92
+        L.append(f'    <text x="{sx}" y="{y0 + 212}" font-size="26" font-weight="700" fill="{color}">{value}</text>')
+        L.append(f'    <text x="{sx}" y="{y0 + 230}" font-size="11" fill="{MUTED}">{label}</text>')
+    L.append(f'    <text x="{40 + 4 * 92}" y="{y0 + 244}" font-size="10" fill="{MUTED}">best {longest}d</text>')
+
+    weeks = weekly_totals(data["days"])
+    mx = max(weeks) if weeks else 0
+    step = 440 / max(len(weeks), 1)
+    base = y0 + 296
+    for i, v in enumerate(weeks):
+        hgt = max(2.0, v / mx * 36) if mx else 2.0
+        L.append(f'    <rect x="{40 + i * step:.1f}" y="{base - hgt:.1f}" width="{step - 1.6:.1f}" height="{hgt:.1f}" '
+                 f'rx="1.5" fill="{ACCENT if v else TRACK}"><title>{v}</title></rect>')
+
+    # Final prompt with a blinking cursor
+    py = y0 + 336
+    L.append(f'    <text x="40" y="{py}" font-size="18"><tspan fill="{ACCENT}">~ $</tspan></text>')
+    L.append(f'    <rect x="84" y="{py - 15}" width="10" height="20" fill="{ACCENT}">'
+             f'<animate attributeName="opacity" values="1;0" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/></rect>')
+
+    return window(w, py + 30, HOST, "\n".join(L))
 
 
 def main():
@@ -241,15 +311,10 @@ def main():
         data = fetch(token, args.user)
 
     os.makedirs(args.out, exist_ok=True)
-    outputs = {
-        "languages-size.svg": language_card(data["size"], "~/languages --by size", "share of code in your repositories"),
-        "languages-activity.svg": language_card(data["activity"], "~/languages --by activity", "weighted by commits · last 12 months"),
-        "contributions.svg": contributions_card(data),
-    }
-    for name, svg in outputs.items():
-        with open(os.path.join(args.out, name), "w", encoding="utf-8") as f:
-            f.write(svg)
-        print("wrote", os.path.join(args.out, name))
+    path = os.path.join(args.out, "terminal.svg")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(terminal_svg(data))
+    print("wrote", path)
 
 
 if __name__ == "__main__":
