@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="open linkedin">
+  <title>LinkedIn</title>
+  <!-- Middle slice of the terminal window: only the left and right borders are visible -->
+  <rect x="1" y="-20" width="898" height="80" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17">
+    <text x="40" y="26"><tspan fill="#2dd4bf">~ $</tspan><tspan fill="#e6edf3" dx="0.6em">open</tspan><tspan fill="#2dd4bf" dx="0.6em" text-decoration="underline">linkedin</tspan><tspan fill="#7d8aa0" dx="0.8em">↗</tspan></text>
+  </g>
+</svg>

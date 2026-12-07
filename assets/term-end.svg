@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 52" width="900" height="52" role="img" aria-label="terminal prompt">
+  <title>~ $</title>
+  <!-- Bottom slice of the terminal window: rounded bottom corners, closing border -->
+  <rect x="1" y="-30" width="898" height="81" rx="12" fill="#141a23" stroke="#303a4b" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17">
+    <text x="40" y="26" fill="#2dd4bf">~ $</text>
+    <rect x="83" y="11" width="10" height="20" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
