@@ -21,19 +21,19 @@
     <text x="860" y="366" text-anchor="end" font-size="14" fill="#9aa7bb">35.1%</text>
     <text x="40" y="394" font-size="15" fill="#e6edf3">Go</text>
     <rect x="170" y="384" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="384" width="412.4" height="10" rx="5" fill="#f4bf4f"/>
+    <rect x="170" y="384" width="412.3" height="10" rx="5" fill="#f4bf4f"/>
     <text x="860" y="394" text-anchor="end" font-size="14" fill="#9aa7bb">24.1%</text>
     <text x="40" y="422" font-size="15" fill="#e6edf3">TypeScript</text>
     <rect x="170" y="412" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="412" width="372.5" height="10" rx="5" fill="#6cb6ff"/>
+    <rect x="170" y="412" width="372.4" height="10" rx="5" fill="#6cb6ff"/>
     <text x="860" y="422" text-anchor="end" font-size="14" fill="#9aa7bb">21.8%</text>
     <text x="40" y="450" font-size="15" fill="#e6edf3">Python</text>
     <rect x="170" y="440" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="440" width="182.5" height="10" rx="5" fill="#b392f0"/>
+    <rect x="170" y="440" width="183.1" height="10" rx="5" fill="#b392f0"/>
     <text x="860" y="450" text-anchor="end" font-size="14" fill="#9aa7bb">10.7%</text>
     <text x="40" y="478" font-size="15" fill="#e6edf3">HTML</text>
     <rect x="170" y="468" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="468" width="83.0" height="10" rx="5" fill="#ec6a5e"/>
+    <rect x="170" y="468" width="82.9" height="10" rx="5" fill="#ec6a5e"/>
     <text x="860" y="478" text-anchor="end" font-size="14" fill="#9aa7bb">4.9%</text>
     <text x="40" y="506" font-size="15" fill="#e6edf3">CSS</text>
     <rect x="170" y="496" width="600" height="10" rx="5" fill="#222b3a"/>
