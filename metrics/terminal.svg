@@ -29,11 +29,11 @@
     <text x="860" y="422" text-anchor="end" font-size="14" fill="#9aa7bb">21.8%</text>
     <text x="40" y="450" font-size="15" fill="#e6edf3">Python</text>
     <rect x="170" y="440" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="440" width="183.9" height="10" rx="5" fill="#b392f0"/>
+    <rect x="170" y="440" width="184.2" height="10" rx="5" fill="#b392f0"/>
     <text x="860" y="450" text-anchor="end" font-size="14" fill="#9aa7bb">10.8%</text>
     <text x="40" y="478" font-size="15" fill="#e6edf3">HTML</text>
     <rect x="170" y="468" width="600" height="10" rx="5" fill="#222b3a"/>
-    <rect x="170" y="468" width="82.7" height="10" rx="5" fill="#ec6a5e"/>
+    <rect x="170" y="468" width="82.5" height="10" rx="5" fill="#ec6a5e"/>
     <text x="860" y="478" text-anchor="end" font-size="14" fill="#9aa7bb">4.8%</text>
     <text x="40" y="506" font-size="15" fill="#e6edf3">CSS</text>
     <rect x="170" y="496" width="600" height="10" rx="5" fill="#222b3a"/>
